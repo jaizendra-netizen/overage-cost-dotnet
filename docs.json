@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.OverageCost",
+  "description": ".NET library and dotnet tool: usage above an included allowance and the extra cost at your price per extra unit, per tool, from figures you enter. Reads no vendor data.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

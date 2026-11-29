@@ -1,0 +1,7 @@
+tool,included_units,base_price,price_per_extra_unit,units_used
+Tool A,1000,49,0.05,1200
+Tool B,5000,99,0.02,3500
+Tool C,200,20,0.5,380
+Tool D,0,0,0.1,50
+Tool E,100,10,1,0
+Tool F,400,30,0.1,300
